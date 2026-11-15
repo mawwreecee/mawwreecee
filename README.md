@@ -9,13 +9,7 @@
 <img width="1200" height="210" alt="ee0007cc12b478b172658e78f024f46d" src="https://github.com/user-attachments/assets/4f786f90-96bd-4ccf-85d6-71fad6f13cef" />
 </p>
 
-<p align="center"> <img width="250" height="250" alt="tumblr_de73a37fefbe132a7e98dfda8e3b777c_3d55c50b_250" src="https://github.com/user-attachments/assets/4be8ec43-f844-41e5-8bc3-c4f8ad95ccec" />
-</p>
-
-
-
-
-<img width="400" height="163" alt="tumblr_4a84976b8b591c70fa38d794ec223230_14e59c2f_400" src="https://github.com/user-attachments/assets/652580b0-6184-4f9d-98d6-1988775331ca" />
+<p align="center">  <img width="900" height="355" alt="BerryFilm_Photo_1794756910356" src="https://github.com/user-attachments/assets/8d7de405-bbcb-41df-877b-7ece52dee99e" />
 </p>
 
 <img width="93" height="93" alt="tumblr_5c14ee13baf2be28038d8b86c518942b_7e846adb_100" src="https://github.com/user-attachments/assets/5b8dd872-2abc-4564-bc6c-b3039a069f65" />
