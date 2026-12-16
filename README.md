@@ -8,10 +8,9 @@
   ────── ♡ ──────
 </div>
 <p align="center"> 
-  I don't have dni, but I block liberally based on vibes
+ I don't have dni, but I block liberally based on vibes
 
 <div align="center">
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fmawwreecee%2Fmawwreecee.json%3Fshow%3Dunique&style=flat&label=%E2%99%A1&labelColor=B18A6B&color=89664F" alt="Unique visitors">
 </div>
-
 
