@@ -1,3 +1,5 @@
+<p align="center"> <img width="350" height="100" alt="BerryFilm_Photo_1797431509693" src="https://github.com/user-attachments/assets/fd1d8ccb-2f61-4b8b-8c1b-c26ccb00003a" />
+
 <p align="center"> <img width="250" height="33" alt="tumblr_76e502d036ea118f3c11d5bdcca6f096_82572cca_250" src="https://github.com/user-attachments/assets/80584729-5aa0-407a-8d62-20eeb5140785" />
 
 <p align="center">  nintendo friend code 7170-4616-2913
