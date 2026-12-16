@@ -4,8 +4,9 @@
 
 <p align="center"> <img width="60" height="60" alt="tumblr_5a5dc38b26d318c574e28934e916ec66_694bb8e5_75" src="https://github.com/user-attachments/assets/38245932-c9ad-430e-b51a-1ec855f73323" />
 
-<p align="center"> I don't have dni, but I block liberally based on vibes
+<p align="center"> 
+  I don't have dni, but I block liberally based on vibes
 
 <div align="center">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fmawwreecee%2Fmawwreecee.json%3Fshow%3Dunique&style=flat&label=%E2%99%A1%20visitors&labelColor=B18A6B&color=89664F" alt="Unique visitors">
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fmawwreecee%2Fmawwreecee.json%3Fshow%3Dunique&style=flat&label=%E2%99%A1&labelColor=B18A6B&color=89664F" alt="Unique visitors">
 </div>
