@@ -16,7 +16,7 @@
 
 ────── ♡ ──────
 
-<sub> I don't have dni, but I block liberally based on vibes</sub>
+<sub> antis dni, I block liberally based on vibes</sub>
 
 <br>
 
