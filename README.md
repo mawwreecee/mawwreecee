@@ -1,10 +1,5 @@
 <div align="center">
 
-<img width="350" height="100" alt="BerryFilm_Photo_1797431509693" src="https://github.com/user-attachments/assets/4c5a4d96-84bf-4905-81d9-e40c1dc991fd" />
-
-
-<br>
-
 <img width="250" src="https://github.com/user-attachments/assets/80584729-5aa0-407a-8d62-20eeb5140785" />
 
 <br>
